@@ -71,4 +71,4 @@ If you would like to run this project locally or deploy it to your own Firebase 
 
 ## 📄 License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details. Free to use, modify, and distribute!
+This project is protected by a **Proprietary License** — all rights are reserved. No part of this repository, brand name, code, or design may be copied, modified, distributed, or used without the prior written permission of the copyright owner, **AbdTron (Abdullah)**. See the [LICENSE](LICENSE) file for full details.
