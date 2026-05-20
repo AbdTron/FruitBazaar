@@ -1986,3 +1986,110 @@ ul { list-style: none; }
   }
   .admin-conv-list { border-right: none; border-bottom: 1px solid var(--clr-border); }
 }
+
+/* ── 23. DEVELOPER PROFILE MODAL ── */
+.dev-modal-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--sp-4) 0;
+}
+
+.dev-avatar-wrapper {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--clr-green-light), var(--clr-gold));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--sp-4);
+  box-shadow: 0 8px 30px rgba(45, 154, 88, 0.4);
+  animation: float-avatar 3s ease-in-out infinite;
+}
+
+@keyframes float-avatar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.dev-avatar-icon {
+  font-size: 2.8rem;
+  line-height: 1;
+}
+
+.dev-name {
+  font-size: var(--fs-xl);
+  font-weight: 800;
+  margin-bottom: var(--sp-1);
+  background: linear-gradient(135deg, var(--clr-text), var(--clr-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dev-badge {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--clr-gold);
+  border: 1px solid rgba(245, 166, 35, 0.3);
+  background: rgba(245, 166, 35, 0.1);
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--r-full);
+  margin-bottom: var(--sp-5);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.dev-bio {
+  color: var(--clr-text-muted);
+  font-size: var(--fs-sm);
+  line-height: 1.8;
+  max-width: 480px;
+  margin-bottom: var(--sp-6);
+}
+
+.dev-social-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-3);
+  width: 100%;
+  max-width: 320px;
+}
+
+.dev-social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--r-md);
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  color: var(--clr-text);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all var(--tr-base);
+}
+
+.dev-social-btn svg {
+  flex-shrink: 0;
+}
+
+.dev-social-btn:hover {
+  background: var(--clr-surface-2);
+  border-color: var(--clr-gold);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(245, 166, 35, 0.15);
+  color: var(--clr-gold);
+}
+
+@media (max-width: 480px) {
+  .dev-social-grid {
+    grid-template-columns: 1fr;
+    gap: var(--sp-2);
+  }
+}
