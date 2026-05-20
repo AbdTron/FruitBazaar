@@ -1,0 +1,17 @@
+# Firebase
+.firebase/
+firebase-debug.log
+
+# Node (if you ever add build tools)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Environment / secrets
+.env
