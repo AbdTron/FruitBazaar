@@ -10,7 +10,12 @@ const App = (() => {
   async function init() {
     let app, db, auth;
     try {
-      app  = firebase.initializeApp(FIREBASE_CONFIG);
+      // Support both FIREBASE_CONFIG and firebaseConfig (which is copied directly from Firebase Console)
+      const config = typeof FIREBASE_CONFIG !== 'undefined' ? FIREBASE_CONFIG : (typeof firebaseConfig !== 'undefined' ? firebaseConfig : null);
+      if (!config || !config.apiKey || config.apiKey.startsWith('AIzaSyDwDBV3E6HN_fexJox7LHgRya8m-YsxFqU_placeholder')) {
+        throw new Error("Firebase config not properly set.");
+      }
+      app  = firebase.initializeApp(config);
       db   = firebase.firestore();
       auth = firebase.auth();
     } catch (err) {

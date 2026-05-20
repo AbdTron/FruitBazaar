@@ -20,6 +20,9 @@ const firebaseConfig = {
   measurementId: "G-M1TP613RWK"
 };
 
+// Compatibility mapping for uppercase FIREBASE_CONFIG
+const FIREBASE_CONFIG = firebaseConfig;
+
 // ─── WhatsApp Business Number ─────────────────────────
 // Update with your real number: country code + number, no spaces
 // Pakistan example: 03001234567 → 923001234567
